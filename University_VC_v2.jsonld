@@ -1,0 +1,67 @@
+{
+    "@context": [
+        {
+            "@protected": true,
+            "@version": 1.1,
+            "id": "@id",
+            "type": "@type",
+            "UniversityV2": {
+                "@context": {
+                    "@propagate": true,
+                    "@protected": true,
+                    "iden3-vocab": "urn:uuid:f5817b92-541e-4919-b85c-b410087c2a59#",
+                    "xsd": "http://www.w3.org/2001/XMLSchema#",
+                    "universityName": {
+                        "@id": "iden3-vocab:universityName",
+                        "@type": "xsd:string"
+                    },
+                    "facultyCode": {
+                        "@id": "iden3-vocab:facultyCode",
+                        "@type": "xsd:integer"
+                    },
+                    "departmentCode": {
+                        "@id": "iden3-vocab:departmentCode",
+                        "@type": "xsd:integer"
+                    },
+                    "labName": {
+                        "@id": "iden3-vocab:labName",
+                        "@type": "xsd:string"
+                    },
+                    "roleName": {
+                        "@id": "iden3-vocab:roleName",
+                        "@type": "xsd:string"
+                    },
+                    "subRole": {
+                        "@id": "iden3-vocab:subRole",
+                        "@type": "xsd:integer"
+                    },
+                    "schoolHash": {
+                        "@id": "iden3-vocab:schoolHash",
+                        "@type": "xsd:string"
+                    },
+                    "facultyHash": {
+                        "@id": "iden3-vocab:facultyHash",
+                        "@type": "xsd:string"
+                    },
+                    "departmentHash": {
+                        "@id": "iden3-vocab:departmentHash",
+                        "@type": "xsd:string"
+                    },
+                    "labHash": {
+                        "@id": "iden3-vocab:labHash",
+                        "@type": "xsd:string"
+                    },
+                    "credentialRef": {
+                        "@id": "iden3-vocab:credentialRef",
+                        "@type": "xsd:integer"
+                    },
+                    "enrollmentUntil": {
+                        "@id": "iden3-vocab:enrollmentUntil",
+                        "@type": "xsd:integer"
+                    }
+                },
+                "@id": "urn:uuid:ac0440f0-5cb6-4d68-8b74-7799818f7b32"
+            }
+        }
+    ]
+}
